@@ -461,7 +461,7 @@ h3 {
 
 .floating-status {
   left: -12px;
-  bottom: -16px;
+  bottom: 25px;
   padding: 11px 16px;
   border-radius: 999px;
   background: var(--marigold);
