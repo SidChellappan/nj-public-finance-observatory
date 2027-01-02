@@ -1544,3 +1544,18 @@ footer div { flex-wrap: wrap; }
   .landing-hero { padding-bottom: 65px; }
   .study-summary dt { font-size: 35px; }
 }
+
+/* Static brand mark shared by every page. */
+.site-header .static-logo { width: 287px; height: 42px; min-width: 0; }
+.site-header .static-logo:hover { opacity: 1; }
+.site-header .static-logo img { display: block; width: 88px; height: 88px; max-width: none; flex: none; object-fit: contain; margin-left: -14px; }
+@media (max-width: 800px) {
+  /* The separate Home link replaces the old clickable brand mark. */
+  .site-header .home-link:not([aria-current="page"]) { display: block; }
+}
+@media (max-width: 620px) {
+  .site-header .static-logo { width: 180px; height: 36px; }
+  .site-header:has(.home-link:not([aria-current="page"])) .static-logo { width: 58px; flex: 0 0 58px; }
+  .site-header .home-link:not([aria-current="page"]) { padding: 8px; font-size: 11px; }
+  .site-header .static-logo img { width: 72px; height: 72px; margin-left: -11px; }
+}

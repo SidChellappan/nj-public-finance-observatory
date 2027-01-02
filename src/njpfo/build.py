@@ -58,6 +58,7 @@ REPRODUCIBLE_ARTIFACTS = (
     "docs/assets/net_debt_trend.svg",
     "docs/assets/site.css",
     "docs/assets/site.js",
+    "docs/assets/njpfo-logo-transparent.png",
     *(f"docs/{name}" for name in PUBLIC_PAGES),
     "docs/downloads/mercer_fiscal_panel.csv",
     "docs/downloads/data_dictionary.csv",
@@ -499,7 +500,7 @@ def _render_site(
             encoding="utf-8",
             newline="\n",
         )
-    for asset in ("site.css", "site.js"):
+    for asset in ("site.css", "site.js", "njpfo-logo-transparent.png"):
         shutil.copyfile(TEMPLATE_DIRECTORY / asset, assets / asset)
     (docs / ".nojekyll").write_text("", encoding="utf-8", newline="\n")
 
