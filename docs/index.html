@@ -7,14 +7,22 @@
   <title>NJ Public Finance Observatory</title>
   <link rel="stylesheet" href="assets/site.css?v=245388fdbd3f">
   <script src="assets/site.js?v=245388fdbd3f" defer></script>
+  <style>
+    .home-page .landing-static-logo { width: 287px; height: 42px; min-width: 0; }
+    .home-page .landing-static-logo:hover { opacity: 1; }
+    .home-page .landing-static-logo img { display: block; width: 88px; height: 88px; max-width: none; flex: none; object-fit: contain; margin-left: -14px; }
+    @media (max-width: 620px) {
+      .home-page .landing-static-logo { width: 180px; height: 36px; }
+      .home-page .landing-static-logo img { width: 72px; height: 72px; margin-left: -11px; }
+    }
+  </style>
 </head>
 <body class="home-page">
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
-    <a class="wordmark" href="index.html" aria-label="NJ Public Finance Observatory home">
-      <span class="wordmark-mark" aria-hidden="true">NJ</span>
-      <span>Public Finance Observatory</span>
-    </a>
+    <div class="wordmark landing-static-logo">
+      <img src="assets/njpfo-logo-transparent.png" alt="NJ Public Finance Observatory" width="88" height="88">
+    </div>
     <nav aria-label="Primary navigation">
       <a class="home-link" href="index.html" aria-current="page">Home</a>
       <details class="case-study-menu">
